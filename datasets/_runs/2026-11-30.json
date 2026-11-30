@@ -1,0 +1,19 @@
+{
+  "run_date": "2026-11-30",
+  "started_at": "2026-11-30T01:31:51.884793Z",
+  "finished_at": "2026-11-30T01:33:11.389526Z",
+  "dry_run": false,
+  "results": [
+    {
+      "name": "mandi_prices",
+      "domain": "food_mandi",
+      "status": "failed",
+      "rows": 0,
+      "warnings": [],
+      "days_written": [],
+      "path": null,
+      "duration_seconds": 79.5,
+      "error": "ConnectTimeout: timed out"
+    }
+  ]
+}
