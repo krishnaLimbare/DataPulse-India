@@ -1,0 +1,19 @@
+{
+  "run_date": "2026-12-03",
+  "started_at": "2026-12-03T20:16:25.655002Z",
+  "finished_at": "2026-12-03T20:16:44.077547Z",
+  "dry_run": false,
+  "results": [
+    {
+      "name": "mandi_prices",
+      "domain": "food_mandi",
+      "status": "failed",
+      "rows": 0,
+      "warnings": [],
+      "days_written": [],
+      "path": null,
+      "duration_seconds": 18.42,
+      "error": "ConnectError: [Errno 111] Connection refused"
+    }
+  ]
+}
